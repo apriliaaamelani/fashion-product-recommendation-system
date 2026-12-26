@@ -1,6 +1,7 @@
-numpy<2
+numpy
 pandas
 matplotlib
 seaborn
 scikit-learn
 scikit-surprise
+streamlit
